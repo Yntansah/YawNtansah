@@ -1,4 +1,4 @@
- Hi, I'm Yaw Ntansah 👋
+Hi, I'm Yaw Ntansah 👋
 Data Analyst | SQL • Power BI • Tableau • Excel • PostgreSQL
 Loughborough, United Kingdom
 yntansah@gmail.com
@@ -12,7 +12,6 @@ Spreadsheets: Microsoft Excel (Pivot Tables, Power Query, VLOOKUP, Advanced Form
 Databases: SQL, PostgreSQL 
 Visualisation: Power BI, Tableau 
 Core Skills: Data Cleaning, KPI Reporting, Dashboard Design, Stakeholder Communication   
-
 
 Featured Projects
 
@@ -31,15 +30,11 @@ BSc Agricultural Science Education** — University of Education, Winneba, Ghana
 Data Analytics Training** — Amdari, UK (Excel, SQL, PostgreSQL, Power BI, Tableau)
 9 years teaching — Ghana Education Service
 
-
-
 Let's Connect
 
 I'm actively looking for Data Analyst roles in the UK. Feel free to reach out!
 
 [![Email](https://img.shields.io/badge/Email-yntansah@gmail.com-blue?style=flat&logo=gmail)](mailto:yntansah@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Yaw%20Ntansah-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/yaw-ntansah-65629414b)
-
-
 
 "Without data, you're just another person with an opinion." — W. Edwards Deming
